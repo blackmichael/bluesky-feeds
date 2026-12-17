@@ -124,4 +124,3 @@ go run ./cmd/publish \
 This will print out the Feed URI, which is a combination of your Account DID (otherwise known as the Publisher DID) and the record key. Configure the `FEEDGEN_PUBLISHER_DID` in `.env` to use your Account DID.
 
 Once the feed record is published and your local server is configured, you can run `make run-env` to start the server. At this point you can verify the server is running via your browser or curl. If everything looks good, try searching for your feed on BlueSky!
-
